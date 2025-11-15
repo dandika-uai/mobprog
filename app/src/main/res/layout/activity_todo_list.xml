@@ -12,23 +12,24 @@
         android:id="@+id/tvTitle"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_weight="2"
+        android:layout_weight="3"
         android:text="" />
 
     <TextView
-        android:id="@+id/tvDesc"
+        android:id="@+id/tvIsCompleted"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_weight="3"
+        android:layout_weight="2"
         android:maxLines="2"
         android:ellipsize="end"
+        android:textAlignment="center"
         android:text="" />
 
     <Button
-        android:id="@+id/tvDone"
-        android:layout_width="10dp"
+        android:id="@+id/btnActionView"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_weight="1"
-        android:text="false"/>
+        android:layout_weight="2"
+        android:text="View"/>
 
 </LinearLayout>

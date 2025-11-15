@@ -103,13 +103,14 @@ public class RegisterActivity extends AppCompatActivity {
                 Toast.makeText(RegisterActivity.this, "Error: Register Failed", Toast.LENGTH_SHORT).show();
                 return;
             } else {
+                Toast.makeText(RegisterActivity.this, "Register Success", Toast.LENGTH_SHORT).show();
                 finish();
             }
         }
 
         @Override
         protected Boolean doInBackground(Void... voids) {
-            Boolean isSuccess;
+            boolean isSuccess;
             HttpURLConnection conn = null;
             try {
                 conn = (HttpURLConnection) new URL("https://todo.xynapse.cloud/api/auth/register ").openConnection();

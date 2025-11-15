@@ -1,6 +1,8 @@
 package dika_dandika.mobprog.todolist.model;
 
-public class Todo {
+import java.io.Serializable;
+
+public class Todo implements Serializable {
     public int id;
     public int userId;
     public String title;
